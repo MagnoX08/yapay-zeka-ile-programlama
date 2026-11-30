@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim & Bilgiler - Ramazan Mağazası</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #334155;
+      --text-light: #64748b;
+      --border: #e2e8f0;
+      --danger: #ef4444;
+      --success: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    
+    header { background: var(--primary); color: #fff; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+    .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
+    .logo { font-size: 1.5rem; font-weight: 700; color: var(--accent); display: flex; align-items: center; gap: 0.5rem; }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { font-weight: 500; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .cart-btn { background: var(--accent); color: var(--primary); padding: 0.5rem 1rem; border-radius: 8px; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; cursor: pointer; border: none; transition: background 0.2s; }
+    .cart-btn:hover { background: var(--accent-hover); }
+    #sepet-sayac { background: var(--primary); color: #fff; padding: 0.1rem 0.5rem; border-radius: 50%; font-size: 0.8rem; }
+
+    .container { max-width: 1100px; margin: 3rem auto; padding: 0 2rem; }
+    
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 4rem; }
+    .info-card { background: #fff; border: 1px solid var(--border); padding: 2rem; border-radius: 16px; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+    .info-card h3 { font-size: 1.2rem; font-weight: 700; color: var(--primary); margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem; }
+    .info-card p { color: var(--text-light); font-size: 0.95rem; }
+
+    /* SSS Bölümü */
+    .faq-section { margin-bottom: 4rem; }
+    .section-title { font-size: 1.8rem; font-weight: 700; color: var(--primary); margin-bottom: 1.5rem; text-align: center; }
+    .accordion { display: flex; flex-direction: column; gap: 1rem; max-width: 800px; margin: 0 auto; }
+    .acc-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .acc-header { padding: 1.2rem 1.5rem; font-weight: 700; color: var(--primary); cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: #fff; border: none; width: 100%; text-align: left; font-size: 1rem; }
+    .acc-content { padding: 0 1.5rem 1.2rem 1.5rem; color: var(--text-light); display: none; font-size: 0.95rem; }
+    .acc-item.active .acc-content { display: block; }
+
+    /* Form Bölümü */
+    .contact-form-wrapper { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 3rem; max-width: 800px; margin: 0 auto; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--primary); }
+    .form-control { width: 100%; padding: 0.9rem 1rem; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; transition: border-color 0.2s; }
+    .form-control:focus { border-color: var(--accent); }
+    textarea.form-control { resize: vertical; min-height: 120px; }
+    .submit-btn { background: var(--accent); color: var(--primary); border: none; padding: 1rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; cursor: pointer; width: 100%; transition: background 0.2s; }
+    .submit-btn:hover { background: var(--accent-hover); }
+    .form-message { margin-top: 1rem; text-align: center; font-weight: 600; }
+
+    /* Cart Modal */
+    .cart-modal { position: fixed; top: 0; right: -400px; width: 380px; height: 100%; background: #fff; box-shadow: -5px 0 15px rgba(0,0,0,0.1); z-index: 2000; transition: right 0.3s ease; display: flex; flex-direction: column; }
+    .cart-modal.open { right: 0; }
+    .cart-header { padding: 1.5rem; background: var(--primary); color: #fff; display: flex; justify-content: space-between; align-items: center; }
+    .close-cart { background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+    .cart-body { padding: 1.5rem; flex-grow: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 1rem; }
+    .cart-item { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 0.8rem; }
+    .cart-footer { padding: 1.5rem; border-top: 1px solid var(--border); background: #f8fafc; }
+    .total-row { display: flex; justify-content: space-between; font-size: 1.2rem; font-weight: 700; margin-bottom: 1rem; }
+    .checkout-btn { width: 100%; padding: 0.8rem; background: var(--success); color: #fff; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; }
+
+    footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 3rem 2rem; margin-top: 4rem; }
+    footer p { font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">🌙 Ramazan Mağazası</a>
+      <div class="nav-links">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="contact.html">İletişim</a>
+      </div>
+      <button class="cart-btn" onclick="toggleCart()">
+        🛒 Sepet <span id="sepet-sayac">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Mağaza Bilgi Kartları -->
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>📦 Hızlı ve Güvenli Kargo</h3>
+        <p>Ramazan ayı boyunca tüm siparişleriniz özel ısı yalıtımlı soğuk zincir ambalajlarıyla 24 saat içinde kargoya verilir.</p>
+      </div>
+      <div class="info-card">
+        <h3>🛡️ İftar Garantisi</h3>
+        <p>Beğenmediğiniz tüm gıda ve tatlı ürünlerinde koşulsuz iade ve değişim garantisi sunuyoruz.</p>
+      </div>
+      <div class="info-card">
+        <h3>🤝 Müşteri Memnuniyeti</h3>
+        <p>7/24 destek hattımız ile sahur ve iftar saatlerinizde yaşayabileceğiniz her türlü soru için yanınızdayız.</p>
+      </div>
+    </div>
+
+    <!-- SSS Bölümü -->
+    <section class="faq-section">
+      <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+      <div class="accordion">
+        <div class="acc-item">
+          <button class="acc-header" onclick="toggleAcc(this)">Siparişlerim iftara kadar yetişir mi? <span>+</span></button>
+          <div class="acc-content">Sabit bölgelerde aynı gün hızlı kurye seçeneğimiz bulunmaktadır. Standart kargolar ise ortalama 1-2 iş günü içinde teslim edilmektedir.</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-header" onclick="toggleAcc(this)">Güllaç ve tatlılar taze mi geliyor? <span>+</span></button>
+          <div class="acc-content">Tüm tatlı ürünlerimiz siparişiniz üzerine günlük olarak ustalarımız tarafından hazırlanıp kargolanmaktadır.</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-header" onclick="toggleAcc(this)">İade koşulları nelerdir? <span>+</span></button>
+          <div class="acc-content">Paketi açılmamış kuru gıda ve yöresel ürünleri teslimat tarihinden itibaren 14 gün içinde koşulsuz iade edebilirsiniz.</div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-header" onclick="toggleAcc(this)">Toplu iftar siparişi verebilir miyim? <span>+</span></button>
+          <div class="acc-content">Evet, şirketler veya dernekler için toplu hurma, pide ve iftariyelik siparişlerinizde özel indirimler sunuyoruz.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim Formu -->
+    <section class="contact-form-wrapper">
+      <h2 class="section-title" style="margin-bottom: 1rem;">Bize Ulaşın</h2>
+      <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">Görüş, öneri ve sorularınız için formu doldurabilirsiniz.</p>
+      
+      <form id="iletisimFormu" onsubmit="formuGonder(event)">
+        <div class="form-group">
+          <label for="adSoyad">Ad Soyad</label>
+          <input type="text" id="adSoyad" class="form-control" placeholder="Adınızı ve soyadınızı girin">
+        </div>
+        <div class="form-group">
+          <label for="eposta">E-posta Adresi</label>
+          <input type="email" id="eposta" class="form-control" placeholder="ornek@mail.com">
+        </div>
+        <div class="form-group">
+          <label for="konu">Konu</label>
+          <input type="text" id="konu" class="form-control" placeholder="Mesajınızın konusu">
+        </div>
+        <div class="form-group">
+          <label for="mesaj">Mesaj</label>
+          <textarea id="mesaj" class="form-control" placeholder="Mesajınızı buraya yazın..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Gönder</button>
+        <div id="formMesaj" class="form-message"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Sepet Çekmecesi -->
+  <div class="cart-modal" id="sepetModal">
+    <div class="cart-header">
+      <h3>Alışveriş Sepetim</h3>
+      <button class="close-cart" onclick="toggleCart()">&times;</button>
+    </div>
+    <div class="cart-body" id="sepetListe">
+      <p style="text-align: center; color: var(--text-light);">Sepetiniz boş.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Toplam:</span>
+        <span id="sepetToplam">0 TL</span>
+      </div>
+      <button class="checkout-btn" onclick="alert('Ramazan bereketiyle siparişiniz alındı! Hayırlı iftarlar dileriz.')">Siparişi Tamamla</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Ramazan Mağazası - Tüm Hakları Saklıdır. Bereketli ve Huzurlu Bir Ay Dileriz.</p>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      sepetGuncelleUI();
+    });
+
+    // Akordeon İşlevi
+    function toggleAcc(btn) {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('active');
+      document.querySelectorAll('.acc-item').forEach(acc => acc.classList.remove('active'));
+      if (!isOpen) {
+        item.classList.add('active');
+      }
+    }
+
+    // Form Doğrulama
+    function formuGonder(e) {
+      e.preventDefault();
+      const adSoyad = document.getElementById('adSoyad').value.trim();
+      const eposta = document.getElementById('eposta').value.trim();
+      const konu = document.getElementById('konu').value.trim();
+      const mesaj = document.getElementById('mesaj').value.trim();
+      const formMesaj = document.getElementById('formMesaj');
+
+      if (!adSoyad || !eposta || !konu || !mesaj) {
+        formMesaj.style.color = 'var(--danger)';
+        formMesaj.textContent = 'Lütfen tüm alanları eksiksiz doldurun.';
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(eposta)) {
+        formMesaj.style.color = 'var(--danger)';
+        formMesaj.textContent = 'Lütfen geçerli bir e-posta adresi girin.';
+        return;
+      }
+
+      formMesaj.style.color = 'var(--success)';
+      formMesaj.textContent = 'Mesajınız başarıyla iletildi. Hayırlı Ramazanlar dileriz!';
+      document.getElementById('iletisimFormu').reset();
+    }
+
+    // Sepet İşlemleri (localStorage ortak)
+    function sepettenCikar(id) {
+      let sepet = JSON.parse(localStorage.getItem('ramazan_sepet')) || [];
+      sepet = sepet.filter(item => item.id !== id);
+      localStorage.setItem('ramazan_sepet', JSON.stringify(sepet));
+      sepetGuncelleUI();
+    }
+
+    function sepetGuncelleUI() {
+      const sepet = JSON.parse(localStorage.getItem('ramazan_sepet')) || [];
+      const toplamAdet = sepet.reduce((toplam, item) => toplam + item.adet, 0);
+      document.getElementById('sepet-sayac').textContent = toplamAdet;
+
+      const listeDiv = document.getElementById('sepetListe');
+      const toplamDiv = document.getElementById('sepetToplam');
+
+      if(sepet.length === 0) {
+        listeDiv.innerHTML = '<p style="text-align: center; color: var(--text-light);">Sepetiniz boş.</p>';
+        toplamDiv.textContent = '0 TL';
+        return;
+      }
+
+      listeDiv.innerHTML = '';
+      let genelToplam = 0;
+
+      sepet.forEach(item => {
+        genelToplam += item.fiyat * item.adet;
+        const itemEl = document.createElement('div');
+        itemEl.className = 'cart-item';
+        itemEl.innerHTML = `
+          <div style="display: flex; gap: 0.8rem; align-items: center;">
+            <img src="${item.gorsel}" style="width: 50px; height: 50px; object-fit: cover; border-radius: 8px;">
+            <div>
+              <h4 style="font-size: 0.9rem; font-weight: 700;">${item.ad}</h4>
+              <p style="font-size: 0.8rem; color: var(--text-light);">${item.adet} x ${item.fiyat} TL</p>
+            </div>
+          </div>
+          <button onclick="sepettenCikar(${item.id})" style="background: none; border: none; color: var(--danger); cursor: pointer; font-weight: 700;">Sil</button>
+        `;
+        listeDiv.appendChild(itemEl);
+      });
+
+      toplamDiv.textContent = `${genelToplam} TL`;
+    }
+
+    function toggleCart() {
+      const modal = document.getElementById('sepetModal');
+      modal.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "ad": "Geleneksel Hurma Paketi 1kg",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 350,
+    "eski_fiyat": 400,
+    "stok": 25,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Hurma+Paketi",
+    "kisa_aciklama": "Özenle seçilmiş, en kaliteli Medine hurmaları.",
+    "ozellikler": [
+      "1000g Paket",
+      "Katkısız",
+      "Doğal"
+    ]
+  },
+  {
+    "id": 2,
+    "ad": "Özel Yapım Geleneksel Güllaç",
+    "kategori": "Tatlılar",
+    "fiyat": 220,
+    "eski_fiyat": 250,
+    "stok": 12,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Gullac",
+    "kisa_aciklama": "Ramazan ayının vazgeçilmez hafif ve lezzetli tatlısı.",
+    "ozellikler": [
+      "Taze Yapraklar",
+      "400g",
+      "Geleneksel Tarif"
+    ]
+  },
+  {
+    "id": 3,
+    "ad": "El Yapımı Osmanlı Şerbeti",
+    "kategori": "İçecekler",
+    "fiyat": 110,
+    "eski_fiyat": 140,
+    "stok": 8,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Osmanli+Serbeti",
+    "kisa_aciklama": "İftar sofralarınıza renk katacak ferahlatıcı şerbet.",
+    "ozellikler": [
+      "1 Litre",
+      "Baharat Karışımlı",
+      "Katkısız"
+    ]
+  },
+  {
+    "id": 4,
+    "ad": "Geleneksel Ramazan Pidesi",
+    "kategori": "Fırın",
+    "fiyat": 30,
+    "eski_fiyat": 35,
+    "stok": 45,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Ramazan+Pidesi",
+    "kisa_aciklama": "Sıcak ve taze, yumuşacık iftar pidesi.",
+    "ozellikler": [
+      "Günlük Üretim",
+      "Susamlı",
+      "Özel Un"
+    ]
+  },
+  {
+    "id": 5,
+    "ad": "Közlenmiş Patlıcan Konservesi",
+    "kategori": "İftariyelikler",
+    "fiyat": 90,
+    "eski_fiyat": 110,
+    "stok": 20,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kozlenmis+Patlican",
+    "kisa_aciklama": "Hızlı iftar yemekleriniz için pratik köz patlıcan.",
+    "ozellikler": [
+      "680g Kavanoz",
+      "Doğal Odun Ateşinde",
+      "Katkısız"
+    ]
+  },
+  {
+    "id": 6,
+    "ad": "Hakiki Erzincan Tulum Peyniri",
+    "kategori": "İftariyelikler",
+    "fiyat": 280,
+    "eski_fiyat": 320,
+    "stok": 15,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Tulum+Peyniri",
+    "kisa_aciklama": "İftar sofralarının vazgeçilmez tulum peyniri.",
+    "ozellikler": [
+      "500g",
+      "Koyun Sütü",
+      "Yöresel"
+    ]
+  },
+  {
+    "id": 7,
+    "ad": "Karakovan Çiçek Balı",
+    "kategori": "İftariyelikler",
+    "fiyat": 450,
+    "eski_fiyat": 520,
+    "stok": 10,
+    "puan": 5.0,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cicek+Bali",
+    "kisa_aciklama": "Sahurda enerji veren saf çiçek balı.",
+    "ozellikler": [
+      "850g",
+      "Doğal Petek",
+      "Analizli"
+    ]
+  },
+  {
+    "id": 8,
+    "ad": "Sıkma Keçi Peyniri",
+    "kategori": "İftariyelikler",
+    "fiyat": 190,
+    "eski_fiyat": 220,
+    "stok": 18,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Keci+Peyniri",
+    "kisa_aciklama": "Tam yağlı taze keçi peyniri.",
+    "ozellikler": [
+      "400g",
+      "Saf Keçi Sütü",
+      "Salamura"
+    ]
+  },
+  {
+    "id": 9,
+    "ad": "Ev Yapımı Çilek Reçeli",
+    "kategori": "İftariyelikler",
+    "fiyat": 130,
+    "eski_fiyat": 150,
+    "stok": 22,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cilek+Receli",
+    "kisa_aciklama": "Geleneksel yöntemlerle kaynatılmış mis kokulu reçel.",
+    "ozellikler": [
+      "660g",
+      "Katkısız Şeker",
+      "Bütün Meyve"
+    ]
+  },
+  {
+    "id": 10,
+    "ad": "Siyah Zeytin (Gemlik Tip)",
+    "kategori": "İftariyelikler",
+    "fiyat": 160,
+    "eski_fiyat": 190,
+    "stok": 30,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Siyah+Zeytin",
+    "kisa_aciklama": "Az tuzlu, etli iri sele zeytin.",
+    "ozellikler": [
+      "1kg",
+      "Doğal Fermente",
+      "İri Boy"
+    ]
+  },
+  {
+    "id": 11,
+    "ad": "Sultani Çekirdeksiz Kuru Üzüm",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 95,
+    "eski_fiyat": 120,
+    "stok": 25,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kuru+Uzum",
+    "kisa_aciklama": "Sahurda kompostoluk tatlı kuru üzüm.",
+    "ozellikler": [
+      "500g",
+      "1. Sınıf",
+      "Güneşte Kurutulmuş"
+    ]
+  },
+  {
+    "id": 12,
+    "ad": "Gün Kurusu Kayısı",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 180,
+    "eski_fiyat": 210,
+    "stok": 14,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kuru+Kayisi",
+    "kisa_aciklama": "Malatya'nın doğal gün kurusu kayısıları.",
+    "ozellikler": [
+      "500g",
+      "Kükürtsüz",
+      "Doğal Tat"
+    ]
+  },
+  {
+    "id": 13,
+    "ad": "Kavrulmuş İç Ceviz",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 290,
+    "eski_fiyat": 340,
+    "stok": 19,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=In+Ceviz",
+    "kisa_aciklama": "Güllaç ve tatlılar için taze iç ceviz.",
+    "ozellikler": [
+      "400g",
+      "Yeni Mahsul",
+      "Tam Kepenek"
+    ]
+  },
+  {
+    "id": 14,
+    "ad": "Tahin & Pekmez İkili Set",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 240,
+    "eski_fiyat": 280,
+    "stok": 26,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Tahin+Pekmez",
+    "kisa_aciklama": "Sahurda enerji depolayan geleneksel ikili.",
+    "ozellikler": [
+      "700g Tahin",
+      "800g Üzüm Pekmezi",
+      "Taş Değirmen"
+    ]
+  },
+  {
+    "id": 15,
+    "ad": "Kadayıf Hamuru (Çiğ)",
+    "kategori": "Tatlılar",
+    "fiyat": 90,
+    "eski_fiyat": 110,
+    "stok": 35,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kadayif",
+    "kisa_aciklama": "Evde tel tel kadayıf tatlısı yapmak için.",
+    "ozellikler": [
+      "500g",
+      "Günlük Üretim",
+      "Tel Tel"
+    ]
+  },
+  {
+    "id": 16,
+    "ad": "Fıstıklı Burma Kadayıf",
+    "kategori": "Tatlılar",
+    "fiyat": 380,
+    "eski_fiyat": 440,
+    "stok": 9,
+    "puan": 5.0,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Fistikli+Kadayif",
+    "kisa_aciklama": "Bol Antep fıstıklı nefis çıtır tatlı.",
+    "ozellikler": [
+      "750g",
+      "Gerçek Tereyağlı",
+      "Antep Fıstıklı"
+    ]
+  },
+  {
+    "id": 17,
+    "ad": "Pirinç Unu (Sütlaç İçin)",
+    "kategori": "Tatlılar",
+    "fiyat": 45,
+    "eski_fiyat": 60,
+    "stok": 40,
+    "puan": 4.5,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Pirinc+Unu",
+    "kisa_aciklama": "Geleneksel kıvamlı sütlaçlar için özel un.",
+    "ozellikler": [
+      "500g",
+      "Öğütülmüş",
+      "Glutensiz Doğal"
+    ]
+  },
+  {
+    "id": 18,
+    "ad": "Gerçek Maraş Dondurması (1kg)",
+    "kategori": "Tatlılar",
+    "fiyat": 320,
+    "eski_fiyat": 380,
+    "stok": 11,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Maras+Dondurmasi",
+    "kisa_aciklama": "İftar sonrası tatlılarınızı tamamlayacak keçi sütlü dondurma.",
+    "ozellikler": [
+      "1000g",
+      "Keçi Sütü",
+      "Hakiki Salep"
+    ]
+  },
+  {
+    "id": 19,
+    "ad": "Demirhindi Şerbeti",
+    "kategori": "İçecekler",
+    "fiyat": 120,
+    "eski_fiyat": 150,
+    "stok": 16,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Demirhindi+Serbeti",
+    "kisa_aciklama": "Zengin baharat aromalı geleneksel iftar içeceği.",
+    "ozellikler": [
+      "1 Litre",
+      "Özel Baharatlı",
+      "Soğuk İçilir"
+    ]
+  },
+  {
+    "id": 20,
+    "ad": "Gül Suyu (Doğal)",
+    "kategori": "İçecekler",
+    "fiyat": 85,
+    "eski_fiyat": 100,
+    "stok": 25,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Gul+Suyu",
+    "kisa_aciklama": "Güllaç tatlılarına lezzet katan saf gül suyu.",
+    "ozellikler": [
+      "250ml",
+      "Isparta Gülü",
+      "Yenilebilir"
+    ]
+  },
+  {
+    "id": 21,
+    "ad": "Kuru Erik Kompostoluk",
+    "kategori": "İçecekler",
+    "fiyat": 90,
+    "eski_fiyat": 110,
+    "stok": 20,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kuru+Erik",
+    "kisa_aciklama": "İftarda serinletici kompostolar için ekşi erik.",
+    "ozellikler": [
+      "500g",
+      "Güneşte Kurutulmuş",
+      "Seçme"
+    ]
+  },
+  {
+    "id": 22,
+    "ad": "Geleneksel Kuru Kayısı Kompostosu",
+    "kategori": "İçecekler",
+    "fiyat": 85,
+    "eski_fiyat": 105,
+    "stok": 28,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kayisi+Kompostosu",
+    "kisa_aciklama": "İftara özel hazırlanan vitamin deposu.",
+    "ozellikler": [
+      "500g",
+      "Doğal Dilim",
+      "Pratik Tarif"
+    ]
+  },
+  {
+    "id": 23,
+    "ad": "Tam Buğday Unlu Köy Ekmeği",
+    "kategori": "Fırın",
+    "fiyat": 50,
+    "eski_fiyat": 65,
+    "stok": 30,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Koy+Ekmegi",
+    "kisa_aciklama": "Ekşi mayalı doyurucu sahur ekmeği.",
+    "ozellikler": [
+      "900g",
+      "Ekşi Maya",
+      "Taş Fırın"
+    ]
+  },
+  {
+    "id": 24,
+    "ad": "Ramazan Simidi (5li Paket)",
+    "kategori": "Fırın",
+    "fiyat": 75,
+    "eski_fiyat": 90,
+    "stok": 22,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Ramazan+Simidi",
+    "kisa_aciklama": "Kandil ve ramazan simidi lezzeti.",
+    "ozellikler": [
+      "5 Adet",
+      "Bol Susamlı",
+      "Çıtır"
+    ]
+  },
+  {
+    "id": 25,
+    "ad": "Ev Yapımı Tereyağlı Bazlama",
+    "kategori": "Fırın",
+    "fiyat": 60,
+    "eski_fiyat": 75,
+    "stok": 17,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Bazlama",
+    "kisa_aciklama": "Sahur sofralarına sıcak ve yumuşak bazlama.",
+    "ozellikler": [
+      "4'lü Paket",
+      "Tereyağlı",
+      "Sac Pişimi"
+    ]
+  },
+  {
+    "id": 26,
+    "ad": "Çavdarlı Diyet Sahur Ekmeği",
+    "kategori": "Fırın",
+    "fiyat": 55,
+    "eski_fiyat": 70,
+    "stok": 19,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cavdarli+Ekmek",
+    "kisa_aciklama": "Tok tutma özelliği yüksek lifli ekmek.",
+    "ozellikler": [
+      "750g",
+      "Yüksek Lif",
+      "Çavdar Unu"
+    ]
+  },
+  {
+    "id": 27,
+    "ad": "Ajda Çay Bardağı Seti (6lı)",
+    "kategori": "Sofralık",
+    "fiyat": 150,
+    "eski_fiyat": 190,
+    "stok": 15,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cay+Bardagi",
+    "kisa_aciklama": "İftar sonrası çay keyfi için klasik bardaklar.",
+    "ozellikler": [
+      "6 Adet",
+      "Paşabahçe Kalitesi",
+      "Cam"
+    ]
+  },
+  {
+    "id": 28,
+    "ad": "Bakır İftar Servis Tepsisi",
+    "kategori": "Sofralık",
+    "fiyat": 650,
+    "eski_fiyat": 750,
+    "stok": 7,
+    "puan": 5.0,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Bakir+Tepsi",
+    "kisa_aciklama": "Geleneksel motifli el dövmesi bakır tepsi.",
+    "ozellikler": [
+      "40cm Çap",
+      "El İşçiliği",
+      "Kalın Bakır"
+    ]
+  },
+  {
+    "id": 29,
+    "ad": "Toprak Güveç Kasesi (6lı)",
+    "kategori": "Sofralık",
+    "fiyat": 210,
+    "eski_fiyat": 260,
+    "stok": 13,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Guvec+Kasesi",
+    "kisa_aciklama": "Güllaç ve sütlaç sunumları için toprak kaseler.",
+    "ozellikler": [
+      "6 Adet",
+      "Doğal Toprak",
+      "Fırına Dayanıklı"
+    ]
+  },
+  {
+    "id": 30,
+    "ad": "Osmanlı Motifli İftar Şerbetliği",
+    "kategori": "Sofralık",
+    "fiyat": 890,
+    "eski_fiyat": 990,
+    "stok": 5,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Serbetlik",
+    "kisa_aciklama": "Sofralarınızın baş tacı olacak musluklu şerbetlik.",
+    "ozellikler": [
+      "3 Litre",
+      "Musluklu",
+      "Cam Hazne"
+    ]
+  },
+  {
+    "id": 31,
+    "ad": "Medine Hurması (Sukkari) 1kg",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 420,
+    "eski_fiyat": 480,
+    "stok": 18,
+    "puan": 5.0,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Sukkari+Hurma",
+    "kisa_aciklama": "Ağızda dağılan karamel aromalı özel hurma.",
+    "ozellikler": [
+      "1000g",
+      "Yumuşak Doku",
+      "1. Kalite"
+    ]
+  },
+  {
+    "id": 32,
+    "ad": "Acem Hurması (Cebeli)",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 310,
+    "eski_fiyat": 360,
+    "stok": 21,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cebeli+Hurma",
+    "kisa_aciklama": "İftariyeliklerin vazgeçilmezi etli hurma.",
+    "ozellikler": [
+      "1000g",
+      "İri Boy",
+      "Doğal"
+    ]
+  },
+  {
+    "id": 33,
+    "ad": "Cevizli Ev Baklavası",
+    "kategori": "Tatlılar",
+    "fiyat": 340,
+    "eski_fiyat": 390,
+    "stok": 15,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Ev+Baklavasi",
+    "kisa_aciklama": "El açması yufkayla hazırlanan ev usulü baklava.",
+    "ozellikler": [
+      "1000g",
+      "Bol Cevizli",
+      "Gerçek Şerbet"
+    ]
+  },
+  {
+    "id": 34,
+    "ad": "Sütlü Nuriye Tatlısı",
+    "kategori": "Tatlılar",
+    "fiyat": 310,
+    "eski_fiyat": 360,
+    "stok": 10,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Sutlu+Nuriye",
+    "kisa_aciklama": "Ramazan akşamlarına hafif sütlü şerbetli tatlı.",
+    "ozellikler": [
+      "900g",
+      "Fındıklı",
+      "Sütlü Şerbet"
+    ]
+  },
+  {
+    "id": 35,
+    "ad": "Reyhan Şerbeti",
+    "kategori": "İçecekler",
+    "fiyat": 95,
+    "eski_fiyat": 120,
+    "stok": 24,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Reyhan+Serbeti",
+    "kisa_aciklama": "Taze mor reyhan otundan demlenmiş ferahlık.",
+    "ozellikler": [
+      "1 Litre",
+      "Taze Reyhan",
+      "Limon Aromalı"
+    ]
+  },
+  {
+    "id": 36,
+    "ad": "Kızılcık Şerbeti",
+    "kategori": "İçecekler",
+    "fiyat": 105,
+    "eski_fiyat": 130,
+    "stok": 19,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kizilcik+Serbeti",
+    "kisa_aciklama": "C vitamini deposu geleneksel kızılcık özü.",
+    "ozellikler": [
+      "1 Litre",
+      "Doğal Meyve",
+      "Katkısız"
+    ]
+  },
+  {
+    "id": 37,
+    "ad": "Karakılçık Unlu Köy Pidesi",
+    "kategori": "Fırın",
+    "fiyat": 45,
+    "eski_fiyat": 55,
+    "stok": 27,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Karakilcik+Pide",
+    "kisa_aciklama": "Ata tohumu Karakılçık buğdayından iftar pidesi.",
+    "ozellikler": [
+      "Tekli",
+      "Ata Tohumu",
+      "Odun Ateşi"
+    ]
+  },
+  {
+    "id": 38,
+    "ad": "Lavaş Ekmeği (10'lu)",
+    "kategori": "Fırın",
+    "fiyat": 65,
+    "eski_fiyat": 80,
+    "stok": 33,
+    "puan": 4.5,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Lavas+Ekmegi",
+    "kisa_aciklama": "Sahurda dürüm ve tostlar için ince lavaş.",
+    "ozellikler": [
+      "10 Adet",
+      "Yumuşak",
+      "Günlük"
+    ]
+  },
+  {
+    "id": 39,
+    "ad": "Cam İftar Su Sürahisi",
+    "kategori": "Sofralık",
+    "fiyat": 180,
+    "eski_fiyat": 220,
+    "stok": 16,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Su+Surahisi",
+    "kisa_aciklama": "Zarif işlemeli cam su sürahisi.",
+    "ozellikler": [
+      "1.2 Litre",
+      "Kulpçulu",
+      "Kalın Cam"
+    ]
+  },
+  {
+    "id": 40,
+    "ad": "Gümüş Kaplama Hurmalık",
+    "kategori": "Sofralık",
+    "fiyat": 350,
+    "eski_fiyat": 410,
+    "stok": 12,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Hurmalik",
+    "kisa_aciklama": "İftarda hurma ikramı için şık ayaklı tabak.",
+    "ozellikler": [
+      "20cm",
+      "Gümüş Kaplama",
+      "Desenli"
+    ]
+  },
+  {
+    "id": 41,
+    "ad": "Kavrulmuş Fındık İçi",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 260,
+    "eski_fiyat": 310,
+    "stok": 21,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Findik+Ici",
+    "kisa_aciklama": "Tatlıların ve sahur çerezlerinin vazgeçilmezi.",
+    "ozellikler": [
+      "400g",
+      "Giresun Kalite",
+      "Kavrulmuş"
+    ]
+  },
+  {
+    "id": 42,
+    "ad": "Gün Kurusu İncir",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 230,
+    "eski_fiyat": 270,
+    "stok": 17,
+    "puan": 4.9,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kuru+Incir",
+    "kisa_aciklama": "Aydın dağlarının bal tadında kuru incirleri.",
+    "ozellikler": [
+      "500g",
+      "Doğal Kurutma",
+      "İri Boy"
+    ]
+  },
+  {
+    "id": 43,
+    "ad": "Keşkül Tozu (Hazır)",
+    "kategori": "Tatlılar",
+    "fiyat": 70,
+    "eski_fiyat": 90,
+    "stok": 30,
+    "puan": 4.6,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Keskul+Tozu",
+    "kisa_aciklama": "Osmanlı saray tatlısı keşkülü evde pratik yapın.",
+    "ozellikler": [
+      "300g",
+      "Bademli",
+      "Kolay Tarif"
+    ]
+  },
+  {
+    "id": 44,
+    "ad": "Zerde Tatlısı Karışımı",
+    "kategori": "Tatlılar",
+    "fiyat": 65,
+    "eski_fiyat": 80,
+    "stok": 25,
+    "puan": 4.5,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Zerde",
+    "kisa_aciklama": "Safran kokulu geleneksel zerde tatlısı.",
+    "ozellikler": [
+      "250g",
+      "Safranlı",
+      "Pirinç Bazlı"
+    ]
+  },
+  {
+    "id": 45,
+    "ad": "Adaçayı (Doğal Demleme)",
+    "kategori": "İçecekler",
+    "fiyat": 80,
+    "eski_fiyat": 100,
+    "stok": 29,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Adacayi",
+    "kisa_aciklama": "İftar sonrası mideyi rahatlatan bitki çayı.",
+    "ozellikler": [
+      "100g",
+      "Yaprak Çay",
+      "Doğal Toplama"
+    ]
+  },
+  {
+    "id": 46,
+    "ad": "Kuşburnu Çayı",
+    "kategori": "İçecekler",
+    "fiyat": 85,
+    "eski_fiyat": 105,
+    "stok": 20,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Kusburnu+Cayi",
+    "kisa_aciklama": "Bağışıklık destekleyici ekşi kuşburnu çayı.",
+    "ozellikler": [
+      "150g",
+      "Vitamin C",
+      "Doğal"
+    ]
+  },
+  {
+    "id": 47,
+    "ad": "Tam Buğday Unlu Çubuk Kraker",
+    "kategori": "Fırın",
+    "fiyat": 35,
+    "eski_fiyat": 45,
+    "stok": 40,
+    "puan": 4.4,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Cubuk+Kraker",
+    "kisa_aciklama": "Sahurda atıştırmalık lifli çubuklar.",
+    "ozellikler": [
+      "200g",
+      "Tam Buğday",
+      "Çıtır"
+    ]
+  },
+  {
+    "id": 48,
+    "ad": "Kristal Şekerlik",
+    "kategori": "Sofralık",
+    "fiyat": 220,
+    "eski_fiyat": 270,
+    "stok": 14,
+    "puan": 4.7,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Sekerlik",
+    "kisa_aciklama": "İftar sonrası ikramlar için ayaklı şekerlik.",
+    "ozellikler": [
+      "Kapaklı",
+      "Kristal Kesim",
+      "Şık Tasarım"
+    ]
+  },
+  {
+    "id": 49,
+    "ad": "Kavrulmuş Günlük Antep Fıstığı",
+    "kategori": "Ramazan Lezzetleri",
+    "fiyat": 390,
+    "eski_fiyat": 450,
+    "stok": 16,
+    "puan": 5.0,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Antep+Fistigi",
+    "kisa_aciklama": "Tatlıların ve sofraların gözdesi boz fıstık.",
+    "ozellikler": [
+      "250g",
+      "1. Kalite",
+      "Boz İç"
+    ]
+  },
+  {
+    "id": 50,
+    "ad": "Geleneksel Safranlı İftar Lokumu",
+    "kategori": "Tatlılar",
+    "fiyat": 140,
+    "eski_fiyat": 170,
+    "stok": 23,
+    "puan": 4.8,
+    "gorsel": "https://placehold.co/600x400/1a1a2e/00f5d4?text=Lokum",
+    "kisa_aciklama": "İftarda kahve yanında mis kokulu safranlı lokum.",
+    "ozellikler": [
+      "500g",
+      "Özel Kutu",
+      "Geleneksel Kesim"
+    ]
+  }
+]
