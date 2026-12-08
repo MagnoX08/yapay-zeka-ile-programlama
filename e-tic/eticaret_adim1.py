@@ -3,7 +3,7 @@ import os
 import re
 import google.generativeai as genai
 
-API_KEY = ""
+API_KEY = "API-BURAYA-GİRİLECEK"
 genai.configure(api_key=API_KEY)
 
 HEDEF_URUN_SAYISI = 50
